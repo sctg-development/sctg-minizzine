@@ -1,0 +1,30 @@
+# Realistic pictures of the README, made by pretty-brochure (https://github.com/sctg-development/pretty-brochure):
+#   sh hardware/tools/make_pictures.sh
+# The board comes from KiCad with its copper, its print and the colours of the 3D models. Lengths in mm.
+version: 1
+
+models:
+  board: {file: build/minizzine.glb, kicad: true}
+
+scenes:
+  minizzine:
+    size: [2000, 1300]
+    content:
+      - {model: board, name: Board}
+    camera: {turn: -26, tilt: 40, zoom: 0.92}
+    studio: {power: 1.3, exposure: 0.3}
+
+  minizzine-ports:
+    size: [2000, 1300]
+    content:
+      - {model: board, name: Board}
+    camera: {turn: 62, tilt: 24, zoom: 0.9}
+    studio: {power: 1.3, exposure: 0.3}
+
+  # The side of the Compute Module, turned towards the camera.
+  minizzine-below:
+    size: [2000, 1300]
+    content:
+      - {model: board, name: Board, turn: {axis: [0, 1, 0], degrees: 180}}
+    camera: {turn: -14, tilt: 48, zoom: 0.9}
+    studio: {power: 1.3, exposure: 0.3}
