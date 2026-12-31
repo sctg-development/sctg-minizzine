@@ -2,9 +2,11 @@
 
 Nothing here has been measured. A line leaves this table with a document or a test record.
 
+**Closed.** 1: the owner accepted the protection of the cell, one Schottky diode and one resistor, on 2026-12-31 (issue 5). It is a design decision:
+no auditor has read it. An instrument that uses this board has it examined with the rest of its file.
+
 | # | Question | Who | Before |
 |---|---|---|---|
-| 1 | Do one Schottky diode and one resistor satisfy the auditor of the instrument for explosive atmospheres? The standard was not read for this board | auditor | order |
 | 2 | Check by the manufacturer (DFM), and impedances of its stack | owner | order |
 | 3 | A second person compares the 200 contacts with the official carrier board | owner | order |
 | 4 | 5 V: six contacts of 0.3 A make 1.8 A, and the module can ask for 2.5 A at its peak. Measure the consumption with the real program | measurement | series |
