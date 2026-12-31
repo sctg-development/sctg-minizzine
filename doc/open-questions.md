@@ -19,3 +19,4 @@ Nothing here has been measured. A line leaves this table with a document or a te
 | 13 | The BOOT button is given for -20 to 70 °C, less than the other small parts. Is it enough for the enclosure? | measurement | series |
 | 14 | The board says "NOT FOR MANUFACTURING" while its production files are published. Remove these words, and "DRAFT", when the questions above marked "order" are closed | owner | order |
 | 15 | The angles were compared on the preview of the manufacturer, which has no drawing of J5. Ask for the picture of the first board before the others | owner | order |
+| 16 | J6: its data sheet gives 2.71 mm between the contacts and the legs of the shell on the drawing of the part, but 2.40 mm on the advised holes. Our holes follow 2.71 mm. Try a real connector in the holes | measurement | order |
