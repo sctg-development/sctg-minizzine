@@ -1,0 +1,10 @@
+# Made again by the scripts, or cache of the pictures
+build/
+__pycache__/
+
+# Kept by KiCad for one person
+*.kicad_prl
+fp-info-cache
+*-backups/
+.DS_Store
+.pretty-brochure/
