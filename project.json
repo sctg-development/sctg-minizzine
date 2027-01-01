@@ -1,0 +1,12 @@
+{
+  "about": "What this project is for, shown on the map of the projects. Change it here when the project changes. role: 44 characters at most.",
+  "group": "product",
+  "fr": {
+    "role": "Carte pour Compute Module 5",
+    "text": "Une petite carte au format d’un Raspberry Pi : un appareil prévu pour un Raspberry Pi peut ainsi utiliser un Compute Module 5, qui a sa propre mémoire au lieu d’une carte SD. Le dépôt contient le circuit, la carte et les modèles 3D."
+  },
+  "en": {
+    "role": "Board for a Compute Module 5",
+    "text": "A small board in the shape of a Raspberry Pi: an instrument made for a Raspberry Pi can then use a Compute Module 5, which has its own memory instead of an SD card. The repository holds the circuit, the board and the 3D models."
+  }
+}
