@@ -17,8 +17,9 @@ import math
 import pathlib
 import sys
 
-import logo
 import pcbnew
+
+from sctg_eda import logo
 
 import design
 from gen_schematic import ident, parse
@@ -203,7 +204,7 @@ class Maker:
 
     def logo(self, left, top, side):
         """Logo of SCTG Development in the white ink of the upper side, in a square of ``side`` mm."""
-        for outline in logo.shapes(left, top, side):
+        for outline in logo.shapes(pathlib.Path(__file__).with_name("logo_sctg.svg"), left, top, side):
             shape = pcbnew.PCB_SHAPE(self.board, pcbnew.SHAPE_T_POLY)
             shape.SetPolyShape(outline)
             shape.SetFilled(True)

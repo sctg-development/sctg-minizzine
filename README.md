@@ -34,7 +34,8 @@ instrument designed around a Raspberry Pi use a compute module with its own flas
 | `doc` | [Manual](doc/README.md) |
 
 ```sh
-sh hardware/tools/route_board.sh        # schematic, board and all checks, about two minutes
+python3 -m pip install --no-deps --upgrade --target hardware/tools -r hardware/requirements.txt    # once: tools shared with other boards
+sh hardware/tools/route_board.sh        # schematic, board and all checks, about four minutes
 sh hardware/tools/make_production.sh    # files for the manufacturer
 sh hardware/tools/make_pictures.sh      # the pictures above
 ```

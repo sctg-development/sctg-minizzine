@@ -9,11 +9,15 @@
 | Schematic | `gen_schematic.py` | `minizzine.kicad_sch`, project and its rules |
 | Check of the schematic | `check_schematic.sh` | electrical rules, and net list compared with `design.py` |
 | Placement, fast and power tracks | `gen_board.py` | board without the slow signals |
-| Slow signals | KiCadRoutingTools, called by `route_board.sh` | complete board |
+| Slow signals | `route_signals.py` | complete board |
 | Ground vias, copper areas | `finish_board.py` | final board |
 
 `route_board.sh` runs everything and writes the board only when KiCad finds nothing to report: no fault, no missing connection, no difference with the
 schematic. Two runs give the same file, byte for byte; so a difference in Git is always a real change.
+
+The reading of the logo and the routing of the slow signals come from the library [sctg-eda](https://github.com/sctg-development/sctg-eda), at the exact
+commit of `hardware/requirements.txt`; the router itself is [KiCadRoutingTools](https://github.com/drandyhaas/KiCadRoutingTools). The library keeps a journal of
+what was tried in `build/board/work/route/journal.json`. When a connection stays open, `closed()` of the library names the piece that closes its way.
 
 **To change something**, edit `design.py` or `gen_board.py`, run `route_board.sh`, then look at the board: a program does not see a text that says the wrong thing.
 
