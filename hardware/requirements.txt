@@ -1,0 +1,5 @@
+# Tools of the board: reading of the logo, routing in stages with a journal, last wires.
+# One exact commit: the board must give the same files in ten years.  To change it, make the board again and read the difference.
+# Installed beside the scripts, because the Python of KiCad needs it too:
+#   python3 -m pip install --no-deps --upgrade --target hardware/tools -r hardware/requirements.txt
+sctg-eda @ git+https://github.com/sctg-development/sctg-eda@ce469d252a9cd5a086308e6aff73831cbaaa201b

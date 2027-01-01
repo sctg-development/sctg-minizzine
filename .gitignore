@@ -8,3 +8,7 @@ fp-info-cache
 *-backups/
 .DS_Store
 .pretty-brochure/
+
+# Library installed from hardware/requirements.txt
+hardware/tools/sctg_eda/
+hardware/tools/sctg_eda-*.dist-info/
