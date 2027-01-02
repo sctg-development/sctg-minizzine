@@ -1,3 +1,5 @@
+# Copyright (c) 2026 SCTG Development - Ronan Le Meillat
+# SPDX-License-Identifier: CERN-OHL-S-2.0
 """Finishes the board after the router: ground vias, copper areas, stable identifiers.
 
     <python of KiCad> finish_board.py <routed.kicad_pcb> <final.kicad_pcb>

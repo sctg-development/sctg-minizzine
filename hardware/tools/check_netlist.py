@@ -1,3 +1,5 @@
+# Copyright (c) 2026 SCTG Development - Ronan Le Meillat
+# SPDX-License-Identifier: CERN-OHL-S-2.0
 """Compares the net list that KiCad exports from the drawing with the circuit of ``design.py``.
 
     python3 check_netlist.py <file.net>

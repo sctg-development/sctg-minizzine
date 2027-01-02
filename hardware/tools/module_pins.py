@@ -1,3 +1,5 @@
+# Copyright (c) 2026 SCTG Development - Ronan Le Meillat
+# SPDX-License-Identifier: CERN-OHL-S-2.0
 """Contacts of the Compute Module 5, from table 4 of its data sheet ("4.2. Pinout", edition of 8 June 2026).
 
 The module has two connectors of 100 contacts.  J1 carries the contacts 1 to 100, J2 the contacts 101 to 200: contact ``n`` of J2 is the

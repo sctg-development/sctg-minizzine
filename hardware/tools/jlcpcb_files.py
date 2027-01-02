@@ -1,3 +1,5 @@
+# Copyright (c) 2026 SCTG Development - Ronan Le Meillat
+# SPDX-License-Identifier: CERN-OHL-S-2.0
 """Parts list and places of the parts, with the columns that JLCPCB expects, and archive of the layers.
 
     <python of KiCad> jlcpcb_files.py <places of KiCad.csv> <board.kicad_pcb> <folder>
@@ -31,23 +33,28 @@ def middles(board):
     import pcbnew                                        # here and not above: ``archive`` works with any Python
     result = {}
     for footprint in pcbnew.LoadBoard(str(board)).GetFootprints():
+        # The pads and not the drawing: the legs are what must meet the board.
         box = pcbnew.BOX2I()
         for pad in footprint.Pads():
             box.Merge(pad.GetBoundingBox())
         if footprint.Pads():
+            # KiCad counts in nanometres, with y downwards.
             result[footprint.GetReference()] = (box.GetCenter().x / 1e6, -box.GetCenter().y / 1e6)
     return result
 
 
 def lists(places, board, folder):
     """Write ``bom.csv`` and ``cpl.csv`` in ``folder``.  Raises ``ValueError`` when a part to buy has no code or no place."""
+    # Test points and solder jumpers are only copper, and "dnp" parts stay empty on purpose: nothing to buy.
     parts = {ref: one for ref, one in PARTS.items() if one["bom"] and not one["dnp"]}
     # Without a code, JLCPCB guesses from the value: a part that nobody has chosen would be soldered.
     missing = [ref for ref, one in parts.items() if not one["lcsc"]]
+    # Only the side and the angle are read from this file: its positions are those of the origins, see middles().
     rows = {row["Ref"]: row for row in csv.DictReader(open(places, encoding="utf-8"))}
     if missing or set(parts) - set(rows):
         raise ValueError(f"without code: {missing}, without place: {sorted(set(parts) - set(rows))}")
     centres = middles(board)
+    # One line for each code to buy, not for each value.
     groups = {}
     for ref, one in parts.items():
         groups.setdefault(one["lcsc"], []).append(ref)
@@ -79,6 +86,7 @@ def archive(folder, target):
     layers = {p.name: p.read_bytes() for p in sorted(folder.iterdir()) if p.suffix == ".drl" or p.suffix.startswith(".g")}
     if target.exists():
         with zipfile.ZipFile(target) as old:
+            # KiCad writes the date in each layer: a plain comparison would show a change at each run.
             if sorted(without_dates(n, old.read(n)) for n in old.namelist()) == sorted(without_dates(n, d) for n, d in layers.items()):
                 print("archive: no change")
                 return

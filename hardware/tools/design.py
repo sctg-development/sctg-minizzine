@@ -1,3 +1,5 @@
+# Copyright (c) 2026 SCTG Development - Ronan Le Meillat
+# SPDX-License-Identifier: CERN-OHL-S-2.0
 """Circuit of the mezzanine: the only source of the parts, of their values and of the nets.
 
 ``gen_schematic.py`` draws it, ``gen_board.py`` places it, ``check_netlist.py`` compares it with what KiCad understood.

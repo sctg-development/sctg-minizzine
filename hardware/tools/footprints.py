@@ -1,3 +1,5 @@
+# Copyright (c) 2026 SCTG Development - Ronan Le Meillat
+# SPDX-License-Identifier: CERN-OHL-S-2.0
 """Footprints of the board that the KiCad libraries do not have, drawn from the drawings of the makers.
 
     python3 footprints.py

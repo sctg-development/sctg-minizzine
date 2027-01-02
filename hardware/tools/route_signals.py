@@ -1,3 +1,5 @@
+# Copyright (c) 2026 SCTG Development - Ronan Le Meillat
+# SPDX-License-Identifier: CERN-OHL-S-2.0
 """Routes the slow signals: the last copper of the board, after the fast and the power tracks of gen_board.py.
 
     python3 route_signals.py <placed.kicad_pcb> <working folder> <routed.kicad_pcb>
