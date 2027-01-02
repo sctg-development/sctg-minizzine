@@ -1,3 +1,5 @@
+# Copyright (c) 2026 SCTG Development - Ronan Le Meillat
+# SPDX-License-Identifier: CERN-OHL-S-2.0
 """Compares the contacts of the module with the carrier board published by Raspberry Pi: place of the 200 contacts, and signal of each one.
 
     <python of KiCad> check_module.py <CM5IO.kicad_pcb> <minizzine.kicad_pcb>

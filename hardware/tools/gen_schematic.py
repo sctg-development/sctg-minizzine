@@ -1,3 +1,5 @@
+# Copyright (c) 2026 SCTG Development - Ronan Le Meillat
+# SPDX-License-Identifier: CERN-OHL-S-2.0
 """Draws the schematic of the mezzanine from ``design.py``: one A2 page, its symbol library and the project file.
 
     python3 gen_schematic.py

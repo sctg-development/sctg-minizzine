@@ -1,3 +1,5 @@
+# Copyright (c) 2026 SCTG Development - Ronan Le Meillat
+# SPDX-License-Identifier: CERN-OHL-S-2.0
 """Places the parts of ``design.py`` on the board and draws the copper that needs judgement.  The router does the rest.
 
     <python of KiCad> gen_board.py <board.kicad_pcb> <net list exported from the schematic>
